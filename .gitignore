@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# 行情数据体积大且可随时重新抓取，不入库
+**/data/prices_daily.csv
+
+# 财报原文 PDF 体积大，本地留存即可
+**/filings/*.pdf
+
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+~$*
