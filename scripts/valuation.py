@@ -59,7 +59,8 @@ def project(a: Assumptions) -> pd.DataFrame:
         prev = rev
         rev = rev * (1 + g)
         ebit = rev * a.op_margin[i]
-        nopat = ebit * (1 - a.tax_rate)
+        # 亏损年份不产生现金税盾，直接取 EBIT，避免高估亏损期的现金流
+        nopat = ebit * (1 - a.tax_rate) if ebit > 0 else ebit
         da = rev * a.da_pct[i]
         capex = rev * a.capex_pct[i]
         dwc = (rev - prev) * a.wc_pct_of_delta_rev
@@ -104,20 +105,35 @@ def value(a: Assumptions) -> dict:
     }
 
 
-def reverse_dcf(a: Assumptions, price: float) -> float:
-    """在其他假设不变的前提下，求解当前股价隐含的收入增速调整幅度。
+def shift_growth(a: Assumptions, shift: float) -> Assumptions:
+    return Assumptions(**{**a.__dict__, "growth": [max(g + shift, -0.5) for g in a.growth]})
 
-    返回值是加在每年增速上的百分点偏移量：正数表示市价隐含比基准更乐观的增长。
-    """
-    lo, hi = -0.30, 0.30
+
+def shift_margin(a: Assumptions, shift: float) -> Assumptions:
+    return Assumptions(**{**a.__dict__, "op_margin": [m + shift for m in a.op_margin]})
+
+
+def _solve(a: Assumptions, price: float, make, lo: float, hi: float) -> float | None:
+    """二分求解使模型每股价值等于市价的参数偏移量，区间内无解则返回 None。"""
+    if value(make(a, hi))["per_share"] < price:
+        return None
     for _ in range(200):
         mid = (lo + hi) / 2
-        trial = Assumptions(**{**a.__dict__, "growth": [max(g + mid, -0.5) for g in a.growth]})
-        if value(trial)["per_share"] < price:
+        if value(make(a, mid))["per_share"] < price:
             lo = mid
         else:
             hi = mid
     return (lo + hi) / 2
+
+
+def reverse_dcf(a: Assumptions, price: float) -> float | None:
+    """在其他假设不变的前提下，求解当前股价隐含的收入增速调整幅度（百分点）。"""
+    return _solve(a, price, shift_growth, -0.40, 0.60)
+
+
+def reverse_dcf_margin(a: Assumptions, price: float) -> float | None:
+    """在增长路径不变的前提下，求解当前股价隐含的经营利润率调整幅度（百分点）。"""
+    return _solve(a, price, shift_margin, -0.30, 0.60)
 
 
 def sensitivity(a: Assumptions, waccs: list[float], gs: list[float]) -> pd.DataFrame:
@@ -154,6 +170,11 @@ def main() -> None:
     r = value(a)
     df = r["df"]
 
+    # 小体量公司若一律取整会把所有现金流压成 0，按量级自动决定小数位
+    scale = df["收入"].abs().max()
+    nd = 0 if scale >= 100 else 1 if scale >= 10 else 2
+    money = lambda v: f"{v:,.{nd}f}"
+
     pct = ["增速", "利润率"]
     show = df.copy()
     for col in show.columns:
@@ -162,7 +183,7 @@ def main() -> None:
         elif col == "折现因子":
             show[col] = show[col].map(lambda v: f"{v:.3f}")
         elif col != "年份":
-            show[col] = show[col].map(lambda v: f"{v:,.0f}")
+            show[col] = show[col].map(money)
 
     lines = [
         f"# {c.name} 估值模型输出（{args.scenario} 情景）", "",
@@ -181,34 +202,63 @@ def main() -> None:
     lines += [
         "## 估值结果", "",
         f"| 项目 | 金额 |", "|---|---|",
-        f"| 预测期现值合计 | {r['pv_explicit']:,.0f} |",
-        f"| 终值 | {r['terminal_value']:,.0f} |",
-        f"| 终值现值 | {r['pv_terminal']:,.0f} |",
+        f"| 预测期现值合计 | {money(r['pv_explicit'])} |",
+        f"| 终值 | {money(r['terminal_value'])} |",
+        f"| 终值现值 | {money(r['pv_terminal'])} |",
         f"| 终值占企业价值比重 | {r['terminal_share']:.1%} |",
-        f"| 企业价值 EV | {r['ev']:,.0f} |",
-        f"| 加：净现金 | {a.net_cash:,.0f} |",
-        f"| 加：非经营性股权资产 | {a.other_assets:,.0f} |",
-        f"| **股权价值** | **{r['equity']:,.0f}** |",
-        f"| **每股价值** | **${r['per_share']:,.0f}** |",
+        f"| 企业价值 EV | {money(r['ev'])} |",
+        f"| 加：净现金 | {money(a.net_cash)} |",
+        f"| 加：非经营性股权资产 | {money(a.other_assets)} |",
+        f"| **股权价值** | **{money(r['equity'])}** |",
+        f"| **每股价值** | **${r['per_share']:,.2f}** |",
         "",
     ]
 
     if price:
         upside = r["per_share"] / price - 1
-        shift = reverse_dcf(a, price)
         lines += [
-            f"当前股价 **${price:,.2f}**，模型价值 **${r['per_share']:,.0f}**，"
+            f"当前股价 **${price:,.2f}**，模型价值 **${r['per_share']:,.2f}**，"
             f"隐含空间 **{upside:+.1%}**。", "",
-            "## 反向 DCF", "",
-            f"在其他假设完全不变的前提下，当前股价对应的收入增速需要比基准情形"
-            f"**{'高' if shift > 0 else '低'} {abs(shift):.1%}（每年）**。",
-            "",
-            f"即市场隐含的十年收入路径约为基准情形每年 "
-            f"{', '.join(f'{g + shift:.1%}' for g in a.growth[:5])} …",
-            "",
-            "反向 DCF 的用法不是算出精确数字，而是判断：这条隐含增长路径，"
-            "相对于公司的竞争地位和行业空间，是过于乐观还是过于悲观。", "",
+            "## 反向 DCF：市价要求什么", "",
+            "反向 DCF 的用法不是算出精确数字，而是把「市价」翻译成「必须发生的经营结果」，"
+            "再由你判断这些结果是否可信。下面分别只放松一个变量，其余假设全部不动。", "",
         ]
+
+        g_shift = reverse_dcf(a, price)
+        lines += ["### 只调增速", ""]
+        if g_shift is None:
+            lines += [
+                "**在合理区间内无解**：即使每年收入增速比基准情形高 60 个百分点，"
+                "模型价值仍达不到当前股价。这说明市价无法仅靠「增长更快」来解释，"
+                "差距出在利润率或估值口径上。", "",
+            ]
+        else:
+            implied = shift_growth(a, g_shift)
+            rev10 = project(implied)["收入"].iloc[-1]
+            lines += [
+                f"收入增速需要比基准情形**{'高' if g_shift > 0 else '低'} "
+                f"{abs(g_shift) * 100:.1f} 个百分点（每年）**，"
+                f"即十年路径为 {', '.join(f'{g:.1%}' for g in implied.growth[:5])} …",
+                "",
+                f"对应 {a.base_year + len(a.growth)} 年收入 **{rev10:,.1f} 十亿美元**"
+                f"（今天的 {rev10 / a.base_revenue:,.1f} 倍）。", "",
+            ]
+
+        m_shift = reverse_dcf_margin(a, price)
+        lines += ["### 只调利润率", ""]
+        if m_shift is None:
+            lines += [
+                "**在合理区间内无解**：即使经营利润率比基准情形高 60 个百分点，"
+                "模型价值仍达不到当前股价。", "",
+            ]
+        else:
+            lines += [
+                f"各年 GAAP 经营利润率需要比基准情形**{'高' if m_shift > 0 else '低'} "
+                f"{abs(m_shift) * 100:.1f} 个百分点**，"
+                f"即终局利润率 **{a.op_margin[-1] + m_shift:.1%}**。", "",
+                "判断标准：终局利润率是否超过了同行业最优秀公司的实际水平。"
+                "如果超过，说明市价隐含的不是「经营改善」而是「重新定义行业上限」。", "",
+            ]
 
     sens = sensitivity(a, [a.wacc - 0.02, a.wacc - 0.01, a.wacc, a.wacc + 0.01, a.wacc + 0.02],
                        [a.terminal_growth - 0.01, a.terminal_growth - 0.005,

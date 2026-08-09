@@ -8,7 +8,7 @@
 |---|---|---|---|---|
 | `US.GOOGL（谷歌A）` | Alphabet | GOOGL | 成熟现金牛 + AI 期权 | 已完成首轮 |
 | `US.MU（美光科技）` | Micron | MU | 强周期成长 | 待开始 |
-| `US.NET（Cloudflare）` | Cloudflare | NET | 高增长 SaaS | 待开始 |
+| `US.NET（Cloudflare）` | Cloudflare | NET | 高增长 SaaS | 已完成首轮 |
 | `HK.09988（阿里巴巴）` | 阿里巴巴 | 9988.HK | 分部估值/困境反转 | 待开始 |
 | `SH.603986（兆易创新）` | 兆易创新 | 603986.SS | 国产替代 + 周期 | 待开始 |
 
@@ -58,6 +58,17 @@ $env:PYTHONIOENCODING="utf-8"
 .\.venv\Scripts\python.exe scripts\ratios.py --company GOOGL
 .\.venv\Scripts\python.exe scripts\valuation.py --company GOOGL
 ```
+
+可选的两个补充工具：
+
+```powershell
+# 可比公司倍数表（相对估值）
+.\.venv\Scripts\python.exe scripts\peers.py --company NET --extra CRWD ZS
+# 退出倍数回报表：DCF 不适用的高增长公司改用这个
+.\.venv\Scripts\python.exe scripts\exit_multiple.py --company NET --years 5
+```
+
+**什么时候不该用 DCF**：如果终值占企业价值超过 80%，说明结论几乎全部由永续假设决定，DCF 只是在猜。此时应改用 `exit_multiple.py`，把问题从「值多少钱」换成「持有五年年化回报是多少」。详见 `docs/04_SaaS指标与估值.md`。
 
 新增公司：在 `scripts/config.py` 的 `COMPANIES` 里加一条，把 `templates/company/` 复制成新目录，然后跑上面三条命令。
 
