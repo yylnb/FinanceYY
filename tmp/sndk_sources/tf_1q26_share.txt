@@ -1,0 +1,197 @@
+Combined Revenue of Top Five Global NAND Flash Suppliers Rose by 83.7% QoQ for 1Q26 as Supply Shortages Drove Price Hikes
+Popular Keywords
+#DRAM
+#Foundry
+#AI Server
+#HBM
+#FOPLP
+#CoWoS
+#NAND Flash
+#Automotive
+#MLCC
+#Server
+#Micro LED
+#IC Design
+English
+繁體中文
+简体中文
+Shopping List
+0 items
+Your cart is empty
+Total
+USD 0
+View Cart
+Sign In
+Language
+繁體中文
+简体中文
+Sign In
+About Us
+Research Report
+Research Directory
+Semiconductor
+Display
+Optoelectronics
+Green Energy
+Selected Topics
+Semiconductors
+AI/HBM/Server
+DRAM
+NAND Flash
+Wafer Foundries
+MLCC
+Compound Semiconductor
+Display
+LCD
+OLED
+Upstream Components
+Panel Industry
+Display Supply Chain
+Display Technologies
+LED
+LED Demand / Supply Database
+Micro/Mini LED
+Near-Eye Display
+LED Video Wall
+Automotive LED - Lighting and Display
+General / Agricultural Lighting
+UV LED
+Infrared Sensing - IR LED / VCSEL / EEL
+Sapphire Market
+Energy
+Solar PV
+Lithium Battery and Energy Storage
+Consumer Electronics
+Notebook Computers
+TVs
+Smartphones
+Tablets
+Monitors / AIO
+Emerging Technologies
+Cloud / Edge Computing
+Artificial Intelligence
+Automotive Technologies
+Robot
+Selected Topics
+Semiconductors
+Telecommunications
+Computer System
+Consumer Electronics
+Automotive & EV
+Green Energy & Storage
+Display Panel & LED
+Economics
+Selected Topics
+Membership
+Semiconductor
+N
+Display
+Optoelectronics
+Green Energy
+ICT Applications Research
+Selected Topics
+Price Trends
+DRAM (Index)
+DRAM Spot Price
+DRAM Contract Price
+Module Spot Price
+GDDR Spot Price
+LPDDR Spot Price
+Mobile DRAM Contract Price
+NAND Flash
+NAND Flash Spot Price
+NAND Flash Contract Price
+Wafer Spot Price
+Memory Card Spot Price
+PC-Client OEM SSD Contract Price
+SSD Street Price
+NAND Flash Wafer Contract Price
+eMMC Spot Price
+eMMC/UFS Contract Price
+TFT-LCD (Index)
+Large Size Panel Price
+LCD Smartphone Panel Price
+Street Price
+Large Size Panel Shipment
+PV
+Polysilicon
+Wafer
+Cell
+Module
+PV Glass
+Li-Ion Battery
+Battery Cell & Pack
+Precursor and Cathode Material
+Anode Material
+Separator
+Electrolyte
+Li & Co & Ni
+Other
+Press Center
+News
+Events
+AI Agent
+Q&A Assistant
+Beta
+DataTrack
+Press Center
+Home
+Press Center
+Combined Revenue of Top Five Global NAND Flash Suppliers Rose by 83.7% QoQ for 1Q26 as Supply Shortages Drove Price Hikes
+25 May 2026
+Semiconductors
+TrendForce
+According to TrendForce’s latest survey of the NAND Flash industry, CSPs worldwide experienced an exponential surge in demand for enterprise SSDs in 1Q26 due to the need for high-speed data transmission and the massive data storage capacities required to build out AI server infrastructure. Additionally, a persistent structural shortage of traditional HDDs has led a significant volume of storage-related orders to shift toward QLC enterprise SSDs. Amidst this soaring demand and constrained supply, NAND Flash suppliers’ ASPs broadly exceeded expectations. Hence, the combined revenue of the world’s top five NAND Flash suppliers jumped 83.7% QoQ, surpassing US$38.9 billion.
+Moving into 2Q26, the supply-demand imbalance is expected to persist. Although rising memory costs and higher end-product prices have dampened smartphone and PC demand, brisk server orders will fill this gap. NAND Flash suppliers generally anticipate continued growth in their shipments through the second quarter, and their pricing strategies are expected to sustain elevated ASPs.
+Looking at individual suppliers’ performances in 1Q26, Samsung firmly maintained its top position in the revenue rankings. The company capitalized on quarterly contract pricing and a significant increase in server-related bit shipments, which drove a substantial rise in its ASP. Consequently, Samsung posted US$13.51 billion in NAND Flash revenue, marking a staggering 104.7% QoQ increase—the highest growth rate among the top five—while expanding its revenue market share from 28% to 31.6%.
+SK hynix Group (which includes SK hynix and Solidigm) secured second place with about US$7.53 billion in revenue, reflecting a 44.6% QoQ increase and bringing its market share to 17.6%. This growth momentum was similarly fueled by soaring ASPs. Additionally, the group’s overall revenue was significantly bolstered by its subsidiary, Solidigm, which benefited from a steady influx of orders for high-capacity QLC enterprise SSDs.
+Kioxia delivered a strong performance in 1Q26, with revenue climbed 80% QoQ to US$5.96 billion. The company retained its third-place ranking with a 13.9% market share. Buoyed by the overarching surge in NAND Flash prices and highly favorable market dynamics, Kioxia achieved outstanding results in both revenue and profitability.
+Micron also benefited from the considerable hike in its NAND Flash ASP. Its 1Q26 NAND Flash revenue jumped 96.7% QoQ to US$5.95 billion, allowing its market share to rebound to 13.9% and tying with SanDisk for fourth place.
+SanDisk experienced a massive QoQ revenue increase of over 200% in its data center business, underscoring the success of its strategy to pivot its product mix toward high-value offerings. Its overall 1Q26 NAND Flash revenue matched Micron’s at US$5.95 billion, also reflecting a 96.7% QoQ growth and a 13.9% market share.
+TrendForce indicates that major NAND Flash suppliers will add virtually no new production capacity in 2026. Due to persistently strong AI-related demand, supply shortages are expected to last throughout the year. By year-end, NAND Flash products featuring 200 layers or more will firmly establish themselves as the undisputed market mainstream. Furthermore, production resources will remain heavily focused on server storage applications, continuing to drive the market penetration of high-capacity QLC enterprise SSDs.
+For more information on TrendForce’s semiconductor reports and market data, please visit the
+Report Page
+, leave a
+Message
+, or
+Email
+(SR_MI@trendforce.com) the Sales Department.
+For more on the latest technology industry news and trends, please visit
+News
+.
+Previous Article
+Micron’s Fab 6 Starts LPDDR4 and DDR4 Production, but DDR4 Shortage Is Expected to Persist, Says TrendForce
+Next Article
+Global TV Shipments Hit a Post-Pandemic High for the Same Period in 1Q26 as Memory Price Hikes Led to Early Pull-In of Orders, Says TrendForce
+Subject
+Press Releases
+Subscribe to Newsletters
+Attribution Guide
+RSS Subscription
+In-Depth Analyses
+Infographics
+Videos
+Related Articles
+China Accounts for 56% of Global Optical Module Manufacturing; Short-Term Supply Chain Decoupling Unlikely Under Potential U.S. Restrictions, Says TrendForce
+2026.08.05
+DRAM Supply to Remain Tight in 2027, Prompting NVIDIA to Lower HBM Configurations for Rubin Ultra, Says TrendForce
+2026.08.04
+AI Server Shipments Forecast Raised to Nearly 31% YoY in 2026 as 90% Surge in CSP CapEx Fuels Infrastructure Expansion, Says TrendForce
+2026.08.03
+Related Reports
+MLCC Monthly Datasheet Aug. 2026
+2026.08.03
+WW SSD Street Price - Jul. 31, 2026
+2026.07.31
+3Q26 Consumer DRAM Datasheet
+2026.07.31
+Get in touch with us
+Your Email
+Message
+Send
+Cancel
+Get in touch with us
+Your Email
+Message
+Send
+Cancel

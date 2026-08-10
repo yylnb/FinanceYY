@@ -71,8 +71,11 @@ def build(company: config.Company) -> pd.DataFrame:
     shares = col(bal, "Ordinary Shares Number").reindex(years)
     diluted = col(inc, "Diluted Average Shares")
 
-    tax_rate = (tax / pretax).clip(0, 0.5)
-    nopat = ebit * (1 - tax_rate)
+    reported_tax_rate = tax / pretax
+    # A loss year can have a negative reported effective tax rate. Keep that
+    # disclosure intact, but normalize the rate used in the NOPAT estimate.
+    nopat_tax_rate = reported_tax_rate.clip(0, 0.5)
+    nopat = ebit * (1 - nopat_tax_rate)
     invested = (equity + debt - cash).replace(0, np.nan)
     fcf = ocf - capex
 
@@ -85,7 +88,7 @@ def build(company: config.Company) -> pd.DataFrame:
     m["净利润(十亿)"] = net / BILLION
     m["扣非净利润(十亿)"] = normalized / BILLION
     m["非经常性损益(十亿)"] = unusual / BILLION
-    m["有效税率"] = tax_rate
+    m["有效税率"] = reported_tax_rate
     m["经营现金流(十亿)"] = ocf / BILLION
     m["资本开支(十亿)"] = capex / BILLION
     m["资本开支/收入"] = capex / revenue
@@ -153,8 +156,14 @@ def main() -> None:
     table = build(c)
     table.to_csv(c.data_path / "financial_summary.csv", encoding="utf-8-sig")
 
-    lines = [f"# {c.name} 关键财务指标", "",
-             f"数据来源：yfinance，单位见行名。生成脚本 `scripts/ratios.py`。", ""]
+    lines = [
+        f"# {c.name} 关键财务指标",
+        "",
+        "数据来源：yfinance 聚合报表，单位见行名。该表用于统一快速比较，不替代公司监管申报；季度日期可能被标准化为月末。生成脚本 `scripts/ratios.py`。",
+        "",
+        "ROE、ROA 和 ROIC 使用期末资产负债表余额；有效税率保留报告值，NOPAT 计算另将税率限制在 0%-50%。",
+        "",
+    ]
     header = "| 指标 | " + " | ".join(table.columns) + " |"
     lines += [header, "|" + "---|" * (len(table.columns) + 1)]
     for key, row in table.iterrows():

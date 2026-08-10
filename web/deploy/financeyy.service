@@ -1,0 +1,27 @@
+[Unit]
+Description=FinanceYY Markdown Reader
+After=network.target
+
+[Service]
+Type=simple
+User=financeyy
+Group=financeyy
+WorkingDirectory=/opt/financeyy/web
+Environment=NODE_ENV=production
+EnvironmentFile=/etc/financeyy.env
+ExecStart=/usr/bin/node /opt/financeyy/web/src/server.js
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=15
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=full
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+
+[Install]
+WantedBy=multi-user.target

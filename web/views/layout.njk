@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#ffffff">
+    <title>{{ pageTitle }}</title>
+    <link rel="icon" href="/assets/financeyy-favicon.png" type="image/png" sizes="64x64">
+    <link rel="apple-touch-icon" href="/assets/financeyy-icon.png">
+    <link rel="stylesheet" href="/assets/styles.css">
+    <script defer src="/assets/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳到正文</a>
+    <div class="app-shell" id="app-shell">
+      <aside class="sidebar" id="sidebar" aria-label="文档目录">
+        <div class="sidebar-header">
+          <a class="brand" href="/" aria-label="FinanceYY 首页">
+            <img class="brand-icon" src="/assets/financeyy-favicon.png" alt="" width="30" height="30">
+            <span>FinanceYY</span>
+          </a>
+          <button class="icon-button sidebar-close" id="sidebar-close" type="button" aria-label="关闭目录" title="关闭目录">
+            <img src="/icons/x.svg" alt="" width="20" height="20">
+          </button>
+        </div>
+
+        {% if navigation %}
+          {% include "navigation.njk" %}
+        {% endif %}
+      </aside>
+
+      <button class="sidebar-overlay" id="sidebar-overlay" type="button" aria-label="关闭目录" hidden></button>
+
+      <div class="page-column" id="page-column">
+        <header class="mobile-header">
+          <button class="icon-button" id="sidebar-open" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="打开目录" title="打开目录">
+            <img src="/icons/menu.svg" alt="" width="21" height="21">
+          </button>
+          <a class="mobile-brand" href="/">FinanceYY</a>
+        </header>
+
+        <main class="reader" id="main-content" tabindex="-1">
+          {% block content %}{% endblock %}
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

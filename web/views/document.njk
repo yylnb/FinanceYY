@@ -1,0 +1,18 @@
+{% extends "layout.njk" %}
+
+{% block content %}
+  <div class="document-path" aria-label="文档路径">
+    {% if document.scope == "root" %}
+      <span>首页</span>
+    {% elif document.scope == "templates" %}
+      <span>模板</span>
+    {% else %}
+      <span>公司研究</span>
+    {% endif %}
+    <span aria-hidden="true">/</span>
+    <span>{{ document.relativePath }}</span>
+  </div>
+  <article class="markdown-body">
+    {{ content | safe }}
+  </article>
+{% endblock %}

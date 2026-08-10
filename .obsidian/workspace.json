@@ -1,0 +1,254 @@
+{
+  "main": {
+    "id": "d157514b93ca89a9",
+    "type": "split",
+    "children": [
+      {
+        "id": "54d18eb0bbc38201",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2eb1363683140402",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "US.SNDK（闪迪）/08_估值.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "08_估值"
+            }
+          },
+          {
+            "id": "c09e857925f0252a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "US.SNDK（闪迪）/08_估值.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "08_估值"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "171520ded03dcb16",
+    "type": "split",
+    "children": [
+      {
+        "id": "19ebb3cfc4522375",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2c649764b631c4e1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "ef6f83efe8f8fa9a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "403fc05accb0d018",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 272.70001220703125
+  },
+  "right": {
+    "id": "658b2520104cb4a2",
+    "type": "split",
+    "children": [
+      {
+        "id": "c12e4f9e8d415e02",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1e224e912f6f5be5",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "US.MU（美光科技）/notes/数据真实性核验.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "5b6951fa41d50329",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "US.MU（美光科技）/notes/数据真实性核验.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "9b9e9486b590cafb",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "73160b78a6ae9906",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "326c028ffad54aba",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "US.MU（美光科技）/notes/数据真实性核验.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "2eb1363683140402",
+  "lastOpenFiles": [
+    "web/assets/financeyy-icon-source.png",
+    "web/assets",
+    "web/public/financeyy-favicon.png",
+    "web/public/financeyy-icon.png",
+    "web/public/financeyy-icon-source.png",
+    "web/deploy/financeyy.env.example",
+    "web/deploy/financeyy.service",
+    "web/public/favicon.svg",
+    "web/test-results/reader-mobile-reader-opens-7b341-ccessible-navigation-drawer-desktop-chromium/trace.zip",
+    "web/test-results/reader-mobile-reader-opens-7b341-ccessible-navigation-drawer-mobile-chromium/trace.zip",
+    "web/test-results/reader-mobile-reader-opens-7b341-ccessible-navigation-drawer-desktop-chromium/error-context.md",
+    "web/test-results/reader-mobile-reader-opens-7b341-ccessible-navigation-drawer-desktop-chromium",
+    "web/test-results/reader-mobile-reader-opens-7b341-ccessible-navigation-drawer-mobile-chromium/error-context.md",
+    "web/test-results/reader-mobile-reader-opens-7b341-ccessible-navigation-drawer-mobile-chromium",
+    "web/test-results/reader-desktop-reader-switches-between-company-documents-mobile-chromium/trace.zip",
+    "web/test-results/reader-desktop-reader-switches-between-company-documents-desktop-chromium/trace.zip",
+    "web/test-results/reader-desktop-reader-switches-between-company-documents-mobile-chromium/error-context.md",
+    "web/test-results/reader-desktop-reader-switches-between-company-documents-mobile-chromium",
+    "web/test-results/reader-desktop-reader-switches-between-company-documents-desktop-chromium/error-context.md",
+    "web/README.md",
+    "web/node_modules/lucide-static/sprite.svg",
+    "web/node_modules/lucide-static/icons/zoom-out.svg",
+    "web/node_modules/lucide-static/icons/zoom-in.svg",
+    "web/node_modules/lucide-static/icons/zap.svg",
+    "web/node_modules/lucide-static/icons/zap-off.svg",
+    "web/node_modules/lucide-static/icons/youtube.svg",
+    "web/node_modules/lucide-static/README.md",
+    "web/node_modules/type-is/node_modules/content-type/README.md",
+    "web/node_modules/helmet/README.md",
+    "web/node_modules/a-sync-waterfall/README.md",
+    "web/node_modules/asap/README.md",
+    "web/node_modules/asap/LICENSE.md",
+    "web/node_modules/asap/CHANGES.md",
+    "web/node_modules/playwright-core/lib/tools/skills/playwright-component-testing/references/vue.md",
+    "web/node_modules/playwright-core/lib/tools/skills/playwright-component-testing/references/react.md",
+    "web/node_modules/playwright-core/lib/tools/skills/playwright-component-testing/references/migration.md",
+    "web/node_modules/playwright-core/lib/tools/skills/playwright-component-testing/references/gallery-spec.md",
+    "web/node_modules/playwright-core/lib/tools/skills/playwright-cli/references/tracing.md",
+    "web/node_modules/playwright-core/lib/tools/skills/playwright-cli/references/video-recording.md",
+    "web/node_modules/playwright-core/lib/tools/skills/playwright-cli/references/test-generation.md",
+    "web/node_modules/playwright-core/lib/tools/skills/playwright-cli/references/storage-state.md",
+    "web/node_modules/playwright-core/lib/tools/skills/playwright-cli/references/session-management.md",
+    "web/node_modules/playwright-core/lib/tools/skills/playwright-cli/references/running-code.md",
+    "web/node_modules/playwright-core/lib/tools/skills/playwright-cli/references/element-attributes.md",
+    "web/node_modules/playwright-core/lib/tools/skills/playwright-cli/references/playwright-tests.md",
+    "web/node_modules/playwright-core/lib/tools/skills/playwright-cli/references/request-mocking.md"
+  ]
+}

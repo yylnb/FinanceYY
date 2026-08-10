@@ -34,6 +34,16 @@ class Company:
 
 
 COMPANIES: dict[str, Company] = {
+    "AAPL": Company(
+        code="AAPL",
+        ticker="AAPL",
+        name="Apple Inc. 苹果",
+        folder="US.AAPL（苹果）",
+        currency="USD",
+        market="US",
+        cik="0000320193",
+        peers=["MSFT", "GOOGL", "META", "005930.KS", "SONY"],
+    ),
     "GOOGL": Company(
         code="GOOGL",
         ticker="GOOGL",
@@ -53,6 +63,16 @@ COMPANIES: dict[str, Company] = {
         market="US",
         cik="0000723125",
         peers=["005930.KS", "000660.KS", "WDC", "STX"],
+    ),
+    "SNDK": Company(
+        code="SNDK",
+        ticker="SNDK",
+        name="Sandisk Corporation 闪迪",
+        folder="US.SNDK（闪迪）",
+        currency="USD",
+        market="US",
+        cik="0002023554",
+        peers=["MU", "285A.T", "005930.KS", "000660.KS", "WDC", "STX"],
     ),
     "NET": Company(
         code="NET",

@@ -1,0 +1,192 @@
+AI Server Storage Demand Surges; Top Five NAND Flash Suppliers Post 23.8% QoQ Revenue Growth in 4Q25, Says TrendForce
+Popular Keywords
+#DRAM
+#Foundry
+#AI Server
+#HBM
+#FOPLP
+#CoWoS
+#NAND Flash
+#Automotive
+#MLCC
+#Server
+#Micro LED
+#IC Design
+English
+繁體中文
+简体中文
+Shopping List
+0 items
+Your cart is empty
+Total
+USD 0
+View Cart
+Sign In
+Language
+繁體中文
+简体中文
+Sign In
+About Us
+Research Report
+Research Directory
+Semiconductor
+Display
+Optoelectronics
+Green Energy
+Selected Topics
+Semiconductors
+AI/HBM/Server
+DRAM
+NAND Flash
+Wafer Foundries
+MLCC
+Compound Semiconductor
+Display
+LCD
+OLED
+Upstream Components
+Panel Industry
+Display Supply Chain
+Display Technologies
+LED
+LED Demand / Supply Database
+Micro/Mini LED
+Near-Eye Display
+LED Video Wall
+Automotive LED - Lighting and Display
+General / Agricultural Lighting
+UV LED
+Infrared Sensing - IR LED / VCSEL / EEL
+Sapphire Market
+Energy
+Solar PV
+Lithium Battery and Energy Storage
+Consumer Electronics
+Notebook Computers
+TVs
+Smartphones
+Tablets
+Monitors / AIO
+Emerging Technologies
+Cloud / Edge Computing
+Artificial Intelligence
+Automotive Technologies
+Robot
+Selected Topics
+Semiconductors
+Telecommunications
+Computer System
+Consumer Electronics
+Automotive & EV
+Green Energy & Storage
+Display Panel & LED
+Economics
+Selected Topics
+Membership
+Semiconductor
+N
+Display
+Optoelectronics
+Green Energy
+ICT Applications Research
+Selected Topics
+Price Trends
+DRAM (Index)
+DRAM Spot Price
+DRAM Contract Price
+Module Spot Price
+GDDR Spot Price
+LPDDR Spot Price
+Mobile DRAM Contract Price
+NAND Flash
+NAND Flash Spot Price
+NAND Flash Contract Price
+Wafer Spot Price
+Memory Card Spot Price
+PC-Client OEM SSD Contract Price
+SSD Street Price
+NAND Flash Wafer Contract Price
+eMMC Spot Price
+eMMC/UFS Contract Price
+TFT-LCD (Index)
+Large Size Panel Price
+LCD Smartphone Panel Price
+Street Price
+Large Size Panel Shipment
+PV
+Polysilicon
+Wafer
+Cell
+Module
+PV Glass
+Li-Ion Battery
+Battery Cell & Pack
+Precursor and Cathode Material
+Anode Material
+Separator
+Electrolyte
+Li & Co & Ni
+Other
+Press Center
+News
+Events
+AI Agent
+Q&A Assistant
+Beta
+DataTrack
+Press Center
+Home
+Press Center
+AI Server Storage Demand Surges; Top Five NAND Flash Suppliers Post 23.8% QoQ Revenue Growth in 4Q25, Says TrendForce
+3 March 2026
+Semiconductors
+TrendForce
+The global NAND Flash industry continued to benefit from AI infrastructure build-outs in 4Q25, according to TrendForce’s latest research. All in all, the combined revenue of the top five NAND flash suppliers sharply rose 23.8% QoQ to US$21.17 billion.
+The primary growth driver was explosive demand for enterprise SSDs, fueled by large-scale AI server deployments by North American CSPs. Meanwhile, severe HDD shortages and extended lead times accelerated a shift in orders toward NAND solutions, which further tightened supply. The resulting imbalance worsened NAND shortages and pushed prices higher, directly boosting supplier revenues.
+Looking ahead to 1Q26, persistent supply-demand imbalances are strengthening suppliers’ resolve to raise prices. TrendForce has therefore revised its forecast upward, now projecting overall NAND Flash prices to surge 85–90% QoQ in 1Q26, with industry revenue expected to expand further.
+Samsung retained its top position with $6.6 billion in revenue, up 10% QoQ, though its market share slipped to 28%. While ASPs rose significantly, bit shipments declined sequentially due to a high base in the previous quarter and process transition losses.
+SK Group (SK hynix and Solidigm) posted the strongest growth among the top five, with revenue jumping 47.8% QoQ to approximately $5.21 billion. This lifted the company’s market share to 22.1%, securing them second place. Shipment growth was driven primarily by demand for mobile NAND Flash and enterprise SSDs.
+Kioxia ranked third, reporting revenue of $3.31 billion, up 16.5% QoQ. Both revenue and bit shipments reached record quarterly highs in 4Q25.
+Micron placed fourth with revenue reaching almost $3.03 billion, up 24.8% QoQ. The company continues to expand QLC output while increasing shipments of products based on its ninth-generation (G9) NAND technology, positioning it for further bit output growth in 2026.
+Similarly, SanDisk also recorded revenue of approximately $3.03 billion, up 31.1% QoQ, and ranking fifth. Benefiting from the broader NAND supply shortage, the company has aggressively expanded into the server segment—historically a weaker area—leading to substantial growth in its data center business.
+TrendForce notes that with limited near-term NAND capacity expansion and surging AI demand, pricing momentum is expected to remain strong throughout 2026. Major suppliers are accelerating technology migrations and shifting product focus toward high-capacity QLC enterprise SSDs, such as 122 TB and 245 TB models, to meet the storage density and bandwidth requirements of generative AI workloads. Capacity allocation will increasingly prioritize server applications, further tightening supply for consumer products.
+For more information on reports and market data from TrendForce’s Department of Semiconductor Research, please click
+here
+, or email the Sales Department at SR_MI@trendforce.com
+For additional insights from TrendForce analysts on the latest tech industry news, trends, and forecasts, please visit https://www.trendforce.com/news/
+Previous Article
+Power Consumption Reduced to 5% of Copper Cables as Micro LED CPOs Open New Path for Data Center Interconnects, Says TrendForce
+Next Article
+Global NEV Sales to Grow 14% in 2026; USMCA Renegotiation Poses Critical Risk to Auto Industry, Says TrendForce
+Subject
+Press Releases
+Subscribe to Newsletters
+Attribution Guide
+RSS Subscription
+In-Depth Analyses
+Infographics
+Videos
+Related Articles
+China Accounts for 56% of Global Optical Module Manufacturing; Short-Term Supply Chain Decoupling Unlikely Under Potential U.S. Restrictions, Says TrendForce
+2026.08.05
+DRAM Supply to Remain Tight in 2027, Prompting NVIDIA to Lower HBM Configurations for Rubin Ultra, Says TrendForce
+2026.08.04
+AI Server Shipments Forecast Raised to Nearly 31% YoY in 2026 as 90% Surge in CSP CapEx Fuels Infrastructure Expansion, Says TrendForce
+2026.08.03
+Related Reports
+MLCC Monthly Datasheet Aug. 2026
+2026.08.03
+WW SSD Street Price - Jul. 31, 2026
+2026.07.31
+3Q26 Consumer DRAM Datasheet
+2026.07.31
+Get in touch with us
+Your Email
+Message
+Send
+Cancel
+Get in touch with us
+Your Email
+Message
+Send
+Cancel

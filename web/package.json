@@ -1,0 +1,31 @@
+{
+  "name": "financeyy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "FinanceYY, a read-only Markdown reader for the Finance research workspace.",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test tests/unit/*.test.js",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "compression": "^1.8.1",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "highlight.js": "^11.11.1",
+    "lucide-static": "^0.468.0",
+    "markdown-it": "^14.1.0",
+    "markdown-it-anchor": "^9.2.0",
+    "markdown-it-task-lists": "^2.1.1",
+    "nunjucks": "^3.2.4"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.2",
+    "supertest": "^7.1.4"
+  }
+}

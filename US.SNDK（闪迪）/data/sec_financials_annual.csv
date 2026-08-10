@@ -1,0 +1,5 @@
+fiscal_year,period_end,revenue_m,gross_profit_m,operating_income_m,net_income_m,operating_cash_flow_m,reported_capex_m,reported_fcf_m,adjusted_fcf_m,depreciation_amortization_m,stock_compensation_m,cash_m,total_debt_m,shareholders_equity_m,goodwill_m,source
+2023,2023-06-30,6086,430,-2035,-2143,-713,219,-932,,448,165,292,,,7207,2025 10-K comparative statements
+2024,2024-06-28,6663,1072,-468,-672,-309,166,-475,,224,149,328,814,11082,7207,2025 10-K comparative statements
+2025,2025-06-27,7355,2212,-1377,-1641,84,204,-120,238,163,182,1481,1849,9216,4999,2025 10-K and FY2026 Q4 release reconciliation
+2026,2026-07-03,20248,14472,12389,11433,11671,177,11494,8743,149,232,4762,0,15736,4994,FY2026 Q4 earnings release dated 2026-08-05
