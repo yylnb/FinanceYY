@@ -1,5 +1,0 @@
-fiscal_quarter,period_end,revenue_m,gross_margin,operating_income_m,net_income_m,diluted_eps,datacenter_revenue_m,edge_revenue_m,consumer_revenue_m,reported_fcf_m,adjusted_fcf_m,source
-FY2026_Q1,2025-10-03,2308,0.298,176,112,0.75,269,1387,652,438,448,FY2026 Q1 earnings release
-FY2026_Q2,2026-01-02,3025,0.509,1065,803,5.15,440,1678,907,980,843,FY2026 Q2 earnings release
-FY2026_Q3,2026-04-03,5950,0.784,4111,3615,23.03,1467,3663,820,2993,2417,FY2026 Q4 release; adjusted FCF restated for NBM cash
-FY2026_Q4,2026-07-03,8965,0.846,7037,6903,43.97,2977,5432,556,7083,5035,FY2026 Q4 earnings release
