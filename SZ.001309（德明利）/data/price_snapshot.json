@@ -1,0 +1,16 @@
+{
+  "ticker": "001309.SZ",
+  "longName": "深圳市德明利技术股份有限公司",
+  "englishName": "Shenzhen Techwinsemi Technology Co., Ltd.",
+  "currency": "CNY",
+  "currentPrice": 406.19,
+  "asOf": "2026-08-14",
+  "sharesOutstanding": 226845658,
+  "marketCap": 92144417838,
+  "marketCapYi": 921.4,
+  "fiftyTwoWeekHigh": 980.0,
+  "recentLowAfterCrash": 334.0,
+  "priceToBookQ1": 13.91,
+  "source": "长桥证券公开行情 / 公司股本公告。yfinance 2026-08-16 限流，未写入聚合报表。",
+  "note": "总股本以 2026-01-31 / 一季报 226,845,658 股为准；市值 = 406.19 × 2.26845658 亿股。"
+}

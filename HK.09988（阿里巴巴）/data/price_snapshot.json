@@ -1,0 +1,19 @@
+{
+  "as_of": "2026-08-11T16:08:16+08:00",
+  "ticker": "9988.HK",
+  "close_hkd": 126.4,
+  "shares_outstanding_billion_2026_03_31": 18.580374278,
+  "diluted_weighted_shares_billion_fy2026": 19.235,
+  "market_cap_hkd_billion": 2348.6,
+  "market_cap_rmb_billion_at_fy2026_fx": 2073.7,
+  "fy2026_rmb_per_hkd": 0.88295,
+  "adr_ratio_ordinary_shares_per_ads": 8,
+  "adr_premarket_usd_2026_08_11_0808_et": 129.298,
+  "adr_previous_close_usd_2026_08_10": 132.32,
+  "sources": {
+    "hk_quote": "https://hq.sinajs.cn/list=rt_hk09988",
+    "adr_quote": "https://api.nasdaq.com/api/quote/BABA/info?assetclass=stocks",
+    "shares_and_fx": "FY2026 annual report and results announcement"
+  },
+  "notes": "Market cap uses issued and outstanding shares, while SOTP per-share values use FY2026 diluted weighted shares. FY2026 fiscal year-end FX is used only as a stable RMB/HKD translation anchor."
+}

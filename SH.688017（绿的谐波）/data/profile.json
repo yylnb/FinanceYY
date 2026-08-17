@@ -1,0 +1,23 @@
+{
+  "ticker": "688017.SS",
+  "longName": "苏州绿的谐波传动科技股份有限公司",
+  "englishName": "Leader Harmonious Drive Systems Co., Ltd.",
+  "currency": "CNY",
+  "currentPrice": 362.17,
+  "asOf": "2026-08-17",
+  "sharesOutstanding": 183330125,
+  "floatShares": 183330125,
+  "marketCap": 66396671371,
+  "marketCapYi": 664.0,
+  "enterpriseValueYi": 639.4,
+  "fiftyTwoWeekHigh": 495.66,
+  "fiftyTwoWeekLow": 139.62,
+  "priceToBook": 18.60,
+  "bookValuePerShare": 19.47,
+  "trailingPE": 485.5,
+  "priceToSalesTrailing12Months": 116.3,
+  "dividendYield": 0.00106,
+  "beta": null,
+  "source": "东方财富日线（2026-08-17 收盘）+ 2026 年一季报股本。yfinance 限流，未写入聚合报表。",
+  "note": "总股本 183,330,125 股，已全部流通。市值 = 362.17 × 1.83330125 亿股。TTM PE 用 2025Q2–Q4 + 2026Q1 归母净利约 1.368 亿元。企业价值 = 市值 664.0 亿 − 2026Q1 货币资金/理财/存单约 24.55 亿。"
+}

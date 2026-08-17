@@ -1,0 +1,64 @@
+{
+  "valuation_date": "2026-08-16",
+  "price_date": "2026-08-14",
+  "price_hkd": 440.0,
+  "rmb_per_hkd": 0.88,
+  "diluted_shares_billion": 9.178,
+  "outstanding_shares_billion": 9.011,
+  "amount_unit": "RMB billion",
+  "net_cash": 58.191,
+  "listed_investments_fv": 487.2,
+  "unlisted_investments_bv": 387.9,
+  "fy2026e_non_ifrs_op": 305,
+  "fy2026e_ex_ai_op": 345,
+  "ttm_non_ifrs_op": 293.351,
+  "scenarios": {
+    "bear": {
+      "core_op": 270,
+      "core_ev_op": 10,
+      "core_value": 2700,
+      "ai_option": 0,
+      "listed_haircut": 0.50,
+      "unlisted_haircut": 0.65,
+      "listed_value": 243.6,
+      "unlisted_value": 135.765,
+      "holding_company_discount": 0.15
+    },
+    "base": {
+      "core_op": 305,
+      "core_ev_op": 13,
+      "core_value": 3965,
+      "ai_option": 0,
+      "listed_haircut": 0.25,
+      "unlisted_haircut": 0.50,
+      "listed_value": 365.4,
+      "unlisted_value": 193.95,
+      "holding_company_discount": 0.10
+    },
+    "bull": {
+      "core_op": 345,
+      "core_ev_op": 16,
+      "core_value": 5520,
+      "ai_option": 250,
+      "listed_haircut": 0.10,
+      "unlisted_haircut": 0.35,
+      "listed_value": 438.48,
+      "unlisted_value": 252.135,
+      "holding_company_discount": 0.05
+    }
+  },
+  "probabilities": {
+    "bear": 0.25,
+    "base": 0.50,
+    "bull": 0.25
+  },
+  "calculation": "Core EV = NTM non-IFRS operating profit x EV/OP. Add haircut listed FV and unlisted BV plus optional AI platform value. Apply holding-company discount to that subtotal. Add net cash with no discount. Divide by Q2 2026 diluted WAS. Convert RMB/share to HKD at 0.88 RMB per HKD.",
+  "notes": {
+    "core": "FY2026E non-IFRS OP about RMB305bn assumes H2 grows in line with H1's 9% YoY. Ex-AI OP about RMB345bn uses H1 run-rate of RMB170.5bn. Bear keeps AI drag and slower games/ads. Bull uses ex-AI OP and a higher multiple once FCF recovers.",
+    "multiples": "10x/13x/16x EV/OP are below Tencent's long-run range and below US internet peers, reflecting China risk, VIE and the capex shock. Current price implies about 9.6x after stripping investments.",
+    "investments": "Listed FV fell from RMB672.7bn at 2025-12-31 to RMB487.2bn at 2026-06-30. Haircuts cover tax, liquidity and further mark-to-market risk. Unlisted assets stay at book with a larger haircut.",
+    "ai_option": "Base sets AI option to zero because FY2026E OP already includes the RMB40bn drag. Bull adds RMB250bn for WorkBuddy/Xiaowei becoming a second platform, not because token revenue is proven.",
+    "net_cash": "Q2 net cash RMB58.2bn after RMB59.3bn capex payments and RMB41.6bn dividend. Bear does not cut this to zero; further capex is captured in the lower core multiple instead.",
+    "fx": "0.88 RMB per HKD is aligned with the Alibaba model (0.883). Company PPT translated RMB487bn listed holdings as USD72bn, implying a stronger CNY; using that FX would raise HKD values by a few percent."
+  }
+}

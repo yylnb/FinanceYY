@@ -1,0 +1,15 @@
+{
+  "ticker": "000988.SZ",
+  "longName": "华工科技产业股份有限公司",
+  "currentPrice": 113.66,
+  "sharesOutstanding": 1005502707,
+  "marketCap": 114285437678,
+  "currency": "CNY",
+  "fiftyTwoWeekHigh": 187.66,
+  "fiftyTwoWeekLow": 51.08,
+  "priceToBook": 9.78,
+  "trailingPE": 67.3,
+  "fetched_at": "2026-08-17",
+  "price_source": "东方财富日线 2026-08-17 收盘",
+  "notes": "总股本 10.055 亿股；回购专户 980 万股。市值按总股本计。"
+}

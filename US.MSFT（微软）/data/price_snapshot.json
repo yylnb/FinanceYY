@@ -1,0 +1,13 @@
+{
+  "ticker": "MSFT",
+  "price": 495.4,
+  "currency": "USD",
+  "as_of": "2026-08-16",
+  "shares_outstanding": 7427000000,
+  "diluted_shares_fy2026": 7453000000,
+  "market_cap": 3679335800000,
+  "fifty_two_week_high": 553.72,
+  "fifty_two_week_low": 349.2,
+  "source": "Yahoo chart API + SEC Company Facts",
+  "financial_period": "FY2026 ended 2026-06-30"
+}

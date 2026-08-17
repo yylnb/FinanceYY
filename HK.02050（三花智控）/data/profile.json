@@ -1,0 +1,17 @@
+{
+  "longName": "Zhejiang Sanhua Intelligent Controls Co., Ltd.",
+  "ticker": "2050.HK",
+  "currency": "HKD",
+  "currentPrice": 27.0,
+  "previousClose": 26.14,
+  "marketCap": 113616380000,
+  "sharesOutstanding": 4208013935,
+  "hShares": 476536400,
+  "trailingPE": 25.26,
+  "fiftyTwoWeekHigh": 45.66,
+  "fiftyTwoWeekLow": 24.42,
+  "fxHkdCny": 0.915,
+  "priceCny": 24.71,
+  "source": "tencent qt.gtimg.cn 2026-08-17 close; full-share market cap at H price; FX 1 HKD=0.915 CNY assumed",
+  "fetchedAt": "2026-08-17T15:55:10+08:00"
+}

@@ -1,0 +1,16 @@
+{
+  "longName": "浙江三花智能控制股份有限公司",
+  "ticker": "002050.SZ",
+  "currency": "CNY",
+  "currentPrice": 39.02,
+  "previousClose": 38.3,
+  "marketCap": 164197000000,
+  "sharesOutstanding": 4208013935,
+  "floatShares": 3691044992,
+  "trailingPE": 40.17,
+  "priceToBook": 5.03,
+  "fiftyTwoWeekHigh": 58.28,
+  "fiftyTwoWeekLow": 28.52,
+  "source": "tencent qt.gtimg.cn 2026-08-17 close; 52w from qfq kline",
+  "fetchedAt": "2026-08-17T16:09:33+08:00"
+}

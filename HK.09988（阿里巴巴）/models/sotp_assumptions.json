@@ -1,0 +1,71 @@
+{
+  "valuation_date": "2026-08-11",
+  "price_hkd": 126.4,
+  "rmb_per_hkd": 0.88295,
+  "diluted_shares_billion": 19.235,
+  "amount_unit": "RMB billion",
+  "net_cash": 261,
+  "scenarios": {
+    "bear": {
+      "china_ecommerce_normalized_ebita": 95,
+      "china_ecommerce_ev_ebita": 6,
+      "china_ecommerce_value": 570,
+      "cloud_revenue": 158.132,
+      "cloud_ev_sales": 2.3,
+      "cloud_value": 364,
+      "aidc_revenue": 144.170,
+      "aidc_ev_sales": 0.5,
+      "aidc_value": 72,
+      "all_others_value": 25,
+      "ant_stake_value": 70,
+      "other_investments_value": 100,
+      "capitalized_unallocated_cost": -91,
+      "holding_company_discount": 0.15
+    },
+    "base": {
+      "china_ecommerce_normalized_ebita": 125,
+      "china_ecommerce_ev_ebita": 8,
+      "china_ecommerce_value": 1000,
+      "cloud_revenue": 158.132,
+      "cloud_ev_sales": 4.0,
+      "cloud_value": 633,
+      "aidc_revenue": 144.170,
+      "aidc_ev_sales": 1.0,
+      "aidc_value": 144,
+      "all_others_value": 102,
+      "ant_stake_value": 120,
+      "other_investments_value": 160,
+      "capitalized_unallocated_cost": -76,
+      "holding_company_discount": 0.10
+    },
+    "bull": {
+      "china_ecommerce_normalized_ebita": 145,
+      "china_ecommerce_ev_ebita": 10,
+      "china_ecommerce_value": 1450,
+      "cloud_revenue": 158.132,
+      "cloud_ev_sales": 5.5,
+      "cloud_value": 870,
+      "aidc_revenue": 144.170,
+      "aidc_ev_sales": 1.5,
+      "aidc_value": 216,
+      "all_others_value": 178,
+      "ant_stake_value": 180,
+      "other_investments_value": 220,
+      "capitalized_unallocated_cost": -61,
+      "holding_company_discount": 0.05
+    }
+  },
+  "probabilities": {
+    "bear": 0.25,
+    "base": 0.50,
+    "bull": 0.25
+  },
+  "calculation": "Apply the holding-company discount to operating segments, Ant and other investments after capitalized corporate costs; add net cash without a discount; divide by diluted shares; translate RMB/share to HKD/share.",
+  "notes": {
+    "china_ecommerce": "FY2026 reported adjusted EBITA was RMB107.5bn. Scenario values normalize quick-commerce investment while keeping a lower multiple than global internet platforms.",
+    "cloud": "FY2026 revenue was RMB158.1bn and March-quarter growth was 38% with 9.1% adjusted EBITA margin. Revenue multiples reflect growth and AI demand, but also China/export-control risk.",
+    "ant": "Alibaba owns 33% on a fully diluted basis. Values are deliberately below a simple historical private-market valuation and incorporate liquidity and regulatory discounts.",
+    "other_investments": "Excludes treasury investments already included in net cash and excludes Ant. Values apply large discounts to carrying values because realization timing and taxes are uncertain.",
+    "corporate_cost": "FY2026 unallocated and inter-segment adjusted EBITA costs totaled RMB7.57bn; scenarios capitalize them at approximately 12x, 10x and 8x."
+  }
+}
