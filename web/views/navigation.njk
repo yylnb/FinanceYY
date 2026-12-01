@@ -1,6 +1,6 @@
 <nav class="navigation" aria-label="研究文档">
   <section class="nav-section" aria-labelledby="nav-home-heading">
-    <h2 class="nav-heading" id="nav-home-heading">首页</h2>
+    <h2 class="nav-heading" id="nav-home-heading">工作台</h2>
     <div class="nav-links">
       {% for item in navigation.home %}
         <a class="nav-link{% if item.active %} is-active{% endif %}" href="{% if item.name | lower == 'readme.md' %}/{% else %}{{ item.url }}{% endif %}"{% if item.active %} aria-current="page"{% endif %}>
@@ -11,7 +11,7 @@
   </section>
 
   <section class="nav-section" aria-labelledby="nav-companies-heading">
-    <h2 class="nav-heading" id="nav-companies-heading">公司研究</h2>
+    <h2 class="nav-heading" id="nav-companies-heading">公司研究 <span class="nav-count">{{ navigation.companies.length }}</span></h2>
     <div class="nav-groups">
       {% for company in navigation.companies %}
         <details class="nav-group"{% if company.active %} open{% endif %}>
@@ -26,7 +26,7 @@
               </a>
             {% endfor %}
             {% if company.notes.length %}
-              <div class="nav-subheading">Notes</div>
+              <div class="nav-subheading">研究笔记</div>
               {% for item in company.notes %}
                 <a class="nav-link{% if item.active %} is-active{% endif %}" href="{{ item.url }}"{% if item.active %} aria-current="page"{% endif %}>
                   <span>{{ item.label }}</span>

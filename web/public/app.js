@@ -10,7 +10,7 @@ let lastFocusedElement = null;
 
 function focusableElements() {
   return [...sidebar.querySelectorAll('a[href], button:not([disabled]), summary')]
-    .filter((element) => !element.hasAttribute('hidden'));
+    .filter((element) => element.getClientRects().length > 0);
 }
 
 function isOpen() {
@@ -20,6 +20,13 @@ function isOpen() {
 function updateAccessibility() {
   const mobile = mobileQuery.matches;
   sidebar.setAttribute('aria-hidden', mobile && !isOpen() ? 'true' : 'false');
+  sidebar.inert = mobile && !isOpen();
+  sidebar.setAttribute('role', mobile ? 'dialog' : 'complementary');
+  if (mobile && isOpen()) {
+    sidebar.setAttribute('aria-modal', 'true');
+  } else {
+    sidebar.removeAttribute('aria-modal');
+  }
   openButton.setAttribute('aria-expanded', isOpen() ? 'true' : 'false');
   pageColumn.inert = mobile && isOpen();
 }

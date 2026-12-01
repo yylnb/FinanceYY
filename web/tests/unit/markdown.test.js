@@ -60,6 +60,15 @@ test('rewrites allowed relative documents and hardens external links', () => {
   assert.match(html, /aria-disabled="true"/u);
 });
 
+test('renders table alignment with classes compatible with the content security policy', () => {
+  const html = renderMarkdown('| Left | Center | Right |\n|:---|:---:|---:|\n| A | B | C |', fixtureManifest());
+  for (const alignment of ['left', 'center', 'right']) {
+    assert.match(html, new RegExp(`<th class="align-${alignment}">`, 'u'));
+    assert.match(html, new RegExp(`<td class="align-${alignment}">`, 'u'));
+  }
+  assert.doesNotMatch(html, /style=/u);
+});
+
 test('does not render raw HTML from Markdown', () => {
   const fixture = fixtureManifest();
   const html = renderMarkdown('<script>alert("xss")</script>', fixture);

@@ -3,11 +3,11 @@
 {% block content %}
   <div class="document-path" aria-label="文档路径">
     {% if document.scope == "root" %}
-      <span>首页</span>
+      <span class="path-scope">工作台</span>
     {% elif document.scope == "templates" %}
-      <span>模板</span>
+      <span class="path-scope">模板</span>
     {% else %}
-      <span>公司研究</span>
+      <span class="path-scope">公司研究</span>
     {% endif %}
     <span aria-hidden="true">/</span>
     <span>{{ document.relativePath }}</span>

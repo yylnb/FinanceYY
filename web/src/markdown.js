@@ -106,6 +106,15 @@ export function createMarkdownRenderer({ currentDocument, manifest }) {
 
   markdown.renderer.rules.table_open = () => '<div class="table-scroll"><table>\n';
   markdown.renderer.rules.table_close = () => '</table></div>\n';
+  markdown.renderer.rules.th_open = markdown.renderer.rules.td_open = (tokens, index, options, env, self) => {
+    const token = tokens[index];
+    const styleIndex = token.attrIndex('style');
+    if (styleIndex >= 0) {
+      token.attrJoin('class', token.attrs[styleIndex][1].replace('text-align:', 'align-'));
+      token.attrs.splice(styleIndex, 1);
+    }
+    return self.renderToken(tokens, index, options);
+  };
 
   return markdown;
 }

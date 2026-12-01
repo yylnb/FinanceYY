@@ -4,12 +4,16 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="light">
-    <meta name="theme-color" content="#ffffff">
+    <meta name="theme-color" content="#36E0BB">
     <title>{{ pageTitle }}</title>
-    <link rel="icon" href="/assets/financeyy-favicon.png" type="image/png" sizes="64x64">
-    <link rel="apple-touch-icon" href="/assets/financeyy-icon.png">
-    <link rel="stylesheet" href="/assets/styles.css">
-    <script defer src="/assets/app.js"></script>
+    {% set assetVersion = "vi-20261201" %}
+    <link rel="icon" href="/assets/financeyy-favicon.png?v={{ assetVersion }}" type="image/png" sizes="64x64">
+    <link rel="icon" href="/assets/favicon.svg?v={{ assetVersion }}" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/assets/financeyy-icon.png?v={{ assetVersion }}">
+    <link rel="stylesheet" href="/assets/fonts.css?v={{ assetVersion }}">
+    <link rel="stylesheet" href="/assets/styles.css?v={{ assetVersion }}">
+    <script defer src="/assets/press-feedback.js?v={{ assetVersion }}"></script>
+    <script defer src="/assets/app.js?v={{ assetVersion }}"></script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">跳到正文</a>
@@ -17,7 +21,7 @@
       <aside class="sidebar" id="sidebar" aria-label="文档目录">
         <div class="sidebar-header">
           <a class="brand" href="/" aria-label="FinanceYY 首页">
-            <img class="brand-icon" src="/assets/financeyy-favicon.png" alt="" width="30" height="30">
+            <span class="brand-mark" aria-hidden="true">Y</span>
             <span>FinanceYY</span>
           </a>
           <button class="icon-button sidebar-close" id="sidebar-close" type="button" aria-label="关闭目录" title="关闭目录">
@@ -33,11 +37,16 @@
       <button class="sidebar-overlay" id="sidebar-overlay" type="button" aria-label="关闭目录" hidden></button>
 
       <div class="page-column" id="page-column">
-        <header class="mobile-header">
+        <header class="workspace-header">
           <button class="icon-button" id="sidebar-open" type="button" aria-controls="sidebar" aria-expanded="false" aria-label="打开目录" title="打开目录">
             <img src="/icons/menu.svg" alt="" width="21" height="21">
           </button>
           <a class="mobile-brand" href="/">FinanceYY</a>
+          <span class="workspace-title">公司深度研究工作台</span>
+          <a class="portal-link" href="https://leonyeung.com" aria-label="返回 leonyeung.com 项目导航">
+            <span>leonyeung.com</span>
+            <span class="portal-arrow" aria-hidden="true">↗</span>
+          </a>
         </header>
 
         <main class="reader" id="main-content" tabindex="-1">
